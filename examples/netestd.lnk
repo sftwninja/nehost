@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: MIT
+# wlink options to build NETESTD.DLL, an NE format 16-bit DLL with no
+# C run-time startup code
+format windows dll
+option nocaseexact
+option start=LIBENTRY
+option quiet
+import HOSTADD HOST.HOSTADD
+import _HOSTSUM HOST.7
+import HOSTMISSING HOST.HOSTMISSING
+import _HOSTCONST HOST.9
+import GLOBALALLOC KERNEL.15
+import GLOBALFREE KERNEL.17
+import GLOBALLOCK KERNEL.18
